@@ -1,0 +1,5420 @@
+{
+  "claims": [
+    {
+      "custodian": "custody-g00",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-00-00"
+    },
+    {
+      "custodian": "custody-g00",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-00-01"
+    },
+    {
+      "custodian": "custody-g00",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-00-02"
+    },
+    {
+      "custodian": "custody-g00",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-00-03"
+    },
+    {
+      "custodian": "custody-g00",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-00-04"
+    },
+    {
+      "custodian": "custody-g00",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-00-05"
+    },
+    {
+      "custodian": "custody-g00",
+      "purposes": [
+        "marketing",
+        "analytics",
+        "research"
+      ],
+      "subject": "entity-00-03"
+    },
+    {
+      "custodian": "custody-g00",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "entity-00-04"
+    },
+    {
+      "custodian": "custody-g00",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-00-f-expired"
+    },
+    {
+      "custodian": "custody-g00",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-00-f-corrupt"
+    },
+    {
+      "custodian": "custody-g00",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-00-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g00",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-00-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g00",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "ghost-00"
+    },
+    {
+      "custodian": "custody-g01",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-01-00"
+    },
+    {
+      "custodian": "custody-g01",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-01-01"
+    },
+    {
+      "custodian": "custody-g01",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-01-02"
+    },
+    {
+      "custodian": "custody-g01",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-01-03"
+    },
+    {
+      "custodian": "custody-g01",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-01-04"
+    },
+    {
+      "custodian": "custody-g01",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-01-05"
+    },
+    {
+      "custodian": "custody-g01",
+      "purposes": [
+        "marketing",
+        "analytics",
+        "research"
+      ],
+      "subject": "entity-01-03"
+    },
+    {
+      "custodian": "custody-g01",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "entity-01-04"
+    },
+    {
+      "custodian": "custody-g01",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-01-f-expired"
+    },
+    {
+      "custodian": "custody-g01",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-01-f-corrupt"
+    },
+    {
+      "custodian": "custody-g01",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-01-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g01",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-01-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g01",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "ghost-01"
+    },
+    {
+      "custodian": "custody-g02",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-02-00"
+    },
+    {
+      "custodian": "custody-g02",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-02-01"
+    },
+    {
+      "custodian": "custody-g02",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-02-02"
+    },
+    {
+      "custodian": "custody-g02",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-02-03"
+    },
+    {
+      "custodian": "custody-g02",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-02-04"
+    },
+    {
+      "custodian": "custody-g02",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-02-05"
+    },
+    {
+      "custodian": "custody-g02",
+      "purposes": [
+        "marketing",
+        "analytics",
+        "research"
+      ],
+      "subject": "entity-02-03"
+    },
+    {
+      "custodian": "custody-g02",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "entity-02-04"
+    },
+    {
+      "custodian": "custody-g02",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-02-f-expired"
+    },
+    {
+      "custodian": "custody-g02",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-02-f-corrupt"
+    },
+    {
+      "custodian": "custody-g02",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-02-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g02",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-02-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g02",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "ghost-02"
+    },
+    {
+      "custodian": "custody-g03",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-03-00"
+    },
+    {
+      "custodian": "custody-g03",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-03-01"
+    },
+    {
+      "custodian": "custody-g03",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-03-02"
+    },
+    {
+      "custodian": "custody-g03",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-03-03"
+    },
+    {
+      "custodian": "custody-g03",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-03-04"
+    },
+    {
+      "custodian": "custody-g03",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-03-05"
+    },
+    {
+      "custodian": "custody-g03",
+      "purposes": [
+        "marketing",
+        "analytics",
+        "research"
+      ],
+      "subject": "entity-03-03"
+    },
+    {
+      "custodian": "custody-g03",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "entity-03-04"
+    },
+    {
+      "custodian": "custody-g03",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-03-f-expired"
+    },
+    {
+      "custodian": "custody-g03",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-03-f-corrupt"
+    },
+    {
+      "custodian": "custody-g03",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-03-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g03",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-03-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g03",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "ghost-03"
+    },
+    {
+      "custodian": "custody-g04",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-04-00"
+    },
+    {
+      "custodian": "custody-g04",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-04-01"
+    },
+    {
+      "custodian": "custody-g04",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-04-02"
+    },
+    {
+      "custodian": "custody-g04",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-04-03"
+    },
+    {
+      "custodian": "custody-g04",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-04-04"
+    },
+    {
+      "custodian": "custody-g04",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-04-05"
+    },
+    {
+      "custodian": "custody-g04",
+      "purposes": [
+        "marketing",
+        "analytics",
+        "research"
+      ],
+      "subject": "entity-04-03"
+    },
+    {
+      "custodian": "custody-g04",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "entity-04-04"
+    },
+    {
+      "custodian": "custody-g04",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-04-f-expired"
+    },
+    {
+      "custodian": "custody-g04",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-04-f-corrupt"
+    },
+    {
+      "custodian": "custody-g04",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-04-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g04",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-04-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g04",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "ghost-04"
+    },
+    {
+      "custodian": "custody-g05",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-05-00"
+    },
+    {
+      "custodian": "custody-g05",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-05-01"
+    },
+    {
+      "custodian": "custody-g05",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-05-02"
+    },
+    {
+      "custodian": "custody-g05",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-05-03"
+    },
+    {
+      "custodian": "custody-g05",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-05-04"
+    },
+    {
+      "custodian": "custody-g05",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-05-05"
+    },
+    {
+      "custodian": "custody-g05",
+      "purposes": [
+        "marketing",
+        "analytics",
+        "research"
+      ],
+      "subject": "entity-05-03"
+    },
+    {
+      "custodian": "custody-g05",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "entity-05-04"
+    },
+    {
+      "custodian": "custody-g05",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-05-f-expired"
+    },
+    {
+      "custodian": "custody-g05",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-05-f-corrupt"
+    },
+    {
+      "custodian": "custody-g05",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-05-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g05",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-05-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g05",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "ghost-05"
+    },
+    {
+      "custodian": "custody-g06",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-06-00"
+    },
+    {
+      "custodian": "custody-g06",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-06-01"
+    },
+    {
+      "custodian": "custody-g06",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-06-02"
+    },
+    {
+      "custodian": "custody-g06",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-06-03"
+    },
+    {
+      "custodian": "custody-g06",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-06-04"
+    },
+    {
+      "custodian": "custody-g06",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-06-05"
+    },
+    {
+      "custodian": "custody-g06",
+      "purposes": [
+        "marketing",
+        "analytics",
+        "research"
+      ],
+      "subject": "entity-06-03"
+    },
+    {
+      "custodian": "custody-g06",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "entity-06-04"
+    },
+    {
+      "custodian": "custody-g06",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-06-f-expired"
+    },
+    {
+      "custodian": "custody-g06",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-06-f-corrupt"
+    },
+    {
+      "custodian": "custody-g06",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-06-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g06",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-06-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g06",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "ghost-06"
+    },
+    {
+      "custodian": "custody-g07",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-07-00"
+    },
+    {
+      "custodian": "custody-g07",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-07-01"
+    },
+    {
+      "custodian": "custody-g07",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-07-02"
+    },
+    {
+      "custodian": "custody-g07",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-07-03"
+    },
+    {
+      "custodian": "custody-g07",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-07-04"
+    },
+    {
+      "custodian": "custody-g07",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-07-05"
+    },
+    {
+      "custodian": "custody-g07",
+      "purposes": [
+        "marketing",
+        "analytics",
+        "research"
+      ],
+      "subject": "entity-07-03"
+    },
+    {
+      "custodian": "custody-g07",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "entity-07-04"
+    },
+    {
+      "custodian": "custody-g07",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-07-f-expired"
+    },
+    {
+      "custodian": "custody-g07",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-07-f-corrupt"
+    },
+    {
+      "custodian": "custody-g07",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-07-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g07",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "entity-07-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g07",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "ghost-07"
+    }
+  ],
+  "epoch": 1000000,
+  "injected_defects": {
+    "f-corrupt": "entity-gXX-f-corrupt：marketing 唯一来源签章损坏",
+    "f-crossgrp": "entity-gXX-f-crossgrp：analytics 来源在相邻保管组",
+    "f-expired": "entity-gXX-f-expired：analytics 唯一来源已过期",
+    "f-singlesrc": "entity-gXX-f-singlesrc：两用途只来自同一 source_id",
+    "ghost": "ghost-gXX：无任何许可证"
+  },
+  "licenses": [
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0001",
+      "key_id": "key-light-000",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "ec8ec3e4ec516ecbff3648715ad042170292bdb70c9ee855f4198f2514fe383d",
+      "source_id": "src-0001",
+      "subject": "entity-00-00"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0002",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "cbf005200504814b16ae9388071cf657321d97c316c51bcf98cd68cf6f327566",
+      "source_id": "src-0002",
+      "subject": "entity-00-00"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0003",
+      "key_id": "key-light-001",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "21df68f1c1d385ee6b22fbe00d13303c25deb4f125ab2301bc26feaa055d763c",
+      "source_id": "src-0003",
+      "subject": "entity-00-00"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0004",
+      "key_id": "key-light-002",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "b6105b80d9cc2d2bdade9a6c099f2b2f04ce0f03c6c4c5d711398009935f982a",
+      "source_id": "src-0004",
+      "subject": "entity-00-00"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0005",
+      "key_id": "key-light-003",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "75dd12b5bc12d0a908c3caff9d7a0b28aa54dc6e73ce3e0c95fa2d82a35601b3",
+      "source_id": "src-0005",
+      "subject": "entity-00-00"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0006",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "e20f2a3c5ce4e958a0839409ed2c072fd959e223cf6a8fe5fcfc743d480a2867",
+      "source_id": "src-0006",
+      "subject": "entity-00-00"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0007",
+      "key_id": "key-light-004",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "b917e410b9c31a836a73c0c5526b480d171a14032b9574523a9d3e82eda0cb84",
+      "source_id": "src-0007",
+      "subject": "entity-00-01"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0008",
+      "key_id": "key-light-005",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "cf54dc6b3616692c781d6409fbc01d2698bcc689c37dc7168f771317f35c4803",
+      "source_id": "src-0008",
+      "subject": "entity-00-01"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0009",
+      "key_id": "key-light-006",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "7ed10ce9addb4df3c310037eae0d7045a752c551986608ea69655f87e7becadb",
+      "source_id": "src-0009",
+      "subject": "entity-00-01"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0010",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "dced240ccee545cc6f3f795507e6b984e1d29cc381e91aa4c16af829f1a52e3d",
+      "source_id": "src-0010",
+      "subject": "entity-00-01"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0011",
+      "key_id": "key-light-007",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "22d060bfadb8ea15ea0087dad8eb41eb3775f44df86fdb89176341097c393569",
+      "source_id": "src-0011",
+      "subject": "entity-00-01"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0012",
+      "key_id": "key-light-008",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "f3c5586eb2b22380c433577c0044ef95b7c1265618bf8e61984c72bea5d19c5d",
+      "source_id": "src-0012",
+      "subject": "entity-00-01"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0013",
+      "key_id": "key-light-009",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "0a3be2186f6b6c1eb34c7008875ae84133038f8a618932d3d82f40bf48f9a6d9",
+      "source_id": "src-0013",
+      "subject": "entity-00-02"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0014",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "3072fb840dc89a678b4e24f4851574ced6cc931d44feec949bc9fdd138081f0f",
+      "source_id": "src-0014",
+      "subject": "entity-00-02"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0015",
+      "key_id": "key-light-010",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "91dcf4ba300b50e7cf9666aa32548c39c3446e9115072247ba793aa4c38756ff",
+      "source_id": "src-0015",
+      "subject": "entity-00-02"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0016",
+      "key_id": "key-light-011",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "3cfb5da53c4167c584af586f07351485c8caf2f89ac1eac8bd4468c03d370ff5",
+      "source_id": "src-0016",
+      "subject": "entity-00-02"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0017",
+      "key_id": "key-light-012",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "e9ca80c28844e73ee16cb8ee7c40f01a659533bd9151eed34997dd8cbd943227",
+      "source_id": "src-0017",
+      "subject": "entity-00-02"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0018",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "e7d87594ecf315f6821dc2ff2d3da7bd9907de09336e7b66a8a3bb34b2a566fe",
+      "source_id": "src-0018",
+      "subject": "entity-00-02"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0019",
+      "key_id": "key-light-013",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "e5a50af33f00f1837486776fc2facca1dd2782d81461fc741d4b3d3bd61f3cf4",
+      "source_id": "src-0019",
+      "subject": "entity-00-03"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0020",
+      "key_id": "key-light-014",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "94c2fba5da74b4f4dd245deaab097618ba28e026256daf405e8290e8597cbd04",
+      "source_id": "src-0020",
+      "subject": "entity-00-03"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0021",
+      "key_id": "key-light-015",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "77f4aedc45e7d28a9d565077ca46128613bcb957ac646ed3a377daa3da01c881",
+      "source_id": "src-0021",
+      "subject": "entity-00-03"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0022",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "c5b20ea5426dd5ed8436b30bdfe507222e995ef4a86cf2e6cb613c38712fda41",
+      "source_id": "src-0022",
+      "subject": "entity-00-03"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0023",
+      "key_id": "key-light-016",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "1f6b6e7ed86654209523afe369c71be2afaf155f766cd00be98bf7eb7f8ef473",
+      "source_id": "src-0023",
+      "subject": "entity-00-03"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0024",
+      "key_id": "key-light-017",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "9b48f7fce518b2a39a63c493ed200154291246d373e6c61f3bba0f92327405b2",
+      "source_id": "src-0024",
+      "subject": "entity-00-03"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0025",
+      "key_id": "key-light-018",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "80bae1d5599635fed7f9150a363d1d6c508f927b912281e8b78f2b79acfa63c6",
+      "source_id": "src-0025",
+      "subject": "entity-00-04"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0026",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "08347d870b7a2a26e170bb0cc98a2c014ec36f8b87213a84d43306f00969e5d7",
+      "source_id": "src-0026",
+      "subject": "entity-00-04"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0027",
+      "key_id": "key-light-019",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "f56895cb86705dc9aa7f370d66a0ba56aaf08f38f70862c41cb379aa17e10169",
+      "source_id": "src-0027",
+      "subject": "entity-00-04"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0028",
+      "key_id": "key-light-020",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "a63b7d4ed6f42432d5821f5e95aa412f640b00811f0f3ab8ae2ff47e27420bcb",
+      "source_id": "src-0028",
+      "subject": "entity-00-04"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0029",
+      "key_id": "key-light-021",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "b3691d3cfc634bb38a88740c46e0a77b7b8b7cb1d633e9ceae64c4d9f97f1273",
+      "source_id": "src-0029",
+      "subject": "entity-00-04"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0030",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "a23bd878060accc116aac1b0d2857a6be4d38339cbd9e34a7f757cef3b9c4b5a",
+      "source_id": "src-0030",
+      "subject": "entity-00-04"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0031",
+      "key_id": "key-light-022",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "0cbc67b5d9e0454c75f99dd0b51c71d357df6cda5b36e9575d4eb6f162fa3087",
+      "source_id": "src-0031",
+      "subject": "entity-00-05"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0032",
+      "key_id": "key-light-023",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "58f745aa45932265ae31d876b8388f84ae85c873f377ff9fe353a5702f71e64b",
+      "source_id": "src-0032",
+      "subject": "entity-00-05"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0033",
+      "key_id": "key-light-024",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "7ac50fecabcdf1a3c8440642a02d6505a8afee3ae5d25dccf304699732cc37cd",
+      "source_id": "src-0033",
+      "subject": "entity-00-05"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0034",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "dac00da5a74d8af7a9c9526d239a0d838d4f97fe80016b99e7b4a244e4d20d06",
+      "source_id": "src-0034",
+      "subject": "entity-00-05"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0035",
+      "key_id": "key-light-025",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "faa412b11a79ad3a2af160ee50319a6c42f2e14adac314c4364c328b9900fc38",
+      "source_id": "src-0035",
+      "subject": "entity-00-05"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0036",
+      "key_id": "key-light-026",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "5d2620ef135c24760de71f9155d9f95900c31873b7e697e950cbde49fbab1842",
+      "source_id": "src-0036",
+      "subject": "entity-00-05"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0037",
+      "key_id": "key-light-027",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "1804e78ec71321b93d95a0574adfb4763c6c54157305ca8338ce419616900c9f",
+      "source_id": "src-0037",
+      "subject": "entity-00-f-expired"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 999700,
+      "id": "B0038",
+      "key_id": "key-light-028",
+      "nbf": 999100,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "67502a2117bf81806c84a60075089434499107fb2527340773bcb0c3f8fb7428",
+      "source_id": "src-0038",
+      "subject": "entity-00-f-expired"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0039",
+      "key_id": "key-light-029",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "fef9e296d1ddbcc1373362ae000e13198de7b2354d1453897cc0c9db52178700",
+      "source_id": "src-0039",
+      "subject": "entity-00-f-corrupt"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0040",
+      "key_id": "key-light-030",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "12ba6d319531504d4e0a04bccaeaf42f55e04a688571bff0daa58f5ddf974eff",
+      "source_id": "src-0040",
+      "subject": "entity-00-f-corrupt"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0041",
+      "key_id": "key-light-031",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "edffe4d07545bb907f255343d3d46ffff0e640561f7de124f9e10ea653f886ac",
+      "source_id": "src-0041",
+      "subject": "entity-00-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0042",
+      "key_id": "key-light-032",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "d56e8b64725e7206d7afdc6ee62b3bae7e953e808b7037f7b3fa1c94b7e0d760",
+      "source_id": "src-0042",
+      "subject": "entity-00-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0043",
+      "key_id": "key-light-033",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "026992e5c7cb1d768dbe89ea665f4b681f3cf2cbc5ddff5e331bed7ef071b1d2",
+      "source_id": "src-0043",
+      "subject": "entity-00-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0044",
+      "key_id": "key-light-034",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "e287bfa049813b28b60216588e4f9341dfdc61e6624d483422624a40d55ef37a",
+      "source_id": "src-0043",
+      "subject": "entity-00-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0045",
+      "key_id": "key-light-035",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "468cb7426ef80ee32913612a58fcb92866d145d543100439ee24fdb8ad4546fc",
+      "source_id": "src-0044",
+      "subject": "entity-01-00"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0046",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "28e5db8508f4d34cc528375d53680f0cee46c0b4f5db5023b9ca9b351ab966cd",
+      "source_id": "src-0045",
+      "subject": "entity-01-00"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0047",
+      "key_id": "key-light-036",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "5afb280d90c80c4f25dd4ceac8bc61184be83f984c02186345c7d450e7b97b5f",
+      "source_id": "src-0046",
+      "subject": "entity-01-00"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0048",
+      "key_id": "key-light-037",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "bfc50481b2ad8f95a99144b2b1fea6ca7233d6ff3776f53bfe754b378409e8b8",
+      "source_id": "src-0047",
+      "subject": "entity-01-00"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0049",
+      "key_id": "key-light-038",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "2f4b6816c6a50a04bb085fc8729f45085cda8a029586114cec6143e901ee5da5",
+      "source_id": "src-0048",
+      "subject": "entity-01-00"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0050",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "3eae3564716d7197df89a488fd8a46977e078fb45b60cc48c936845167d74dbb",
+      "source_id": "src-0049",
+      "subject": "entity-01-00"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0051",
+      "key_id": "key-light-039",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "8ccf5d87313ef4bb83ecef8943e0c5b7ac9708ea72677516efae416c26eb56be",
+      "source_id": "src-0050",
+      "subject": "entity-01-01"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0052",
+      "key_id": "key-light-040",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "8386bef913d48a2e76f8f2554c1e8e8135ee0c751ff52c427bfedb886d555313",
+      "source_id": "src-0051",
+      "subject": "entity-01-01"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0053",
+      "key_id": "key-light-041",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "67b1a610eb65103a7a72c8d5f92ea6e0807423c435d41099f7ce7fbe2d930574",
+      "source_id": "src-0052",
+      "subject": "entity-01-01"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0054",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "c95b327ccc48d0f129d464dab5befba87f257cac35a625eb73cf7af396c4f6b7",
+      "source_id": "src-0053",
+      "subject": "entity-01-01"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0055",
+      "key_id": "key-light-042",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "53fc2c6fc34c4ae28e09463b6d4b2728984d962fa334ab064a819ef6f7442941",
+      "source_id": "src-0054",
+      "subject": "entity-01-01"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0056",
+      "key_id": "key-light-043",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "8c7e2a6b10bb1fb46b6aadba7ba3d0b6a7aeb0707e4e779452a66447e23343f0",
+      "source_id": "src-0055",
+      "subject": "entity-01-01"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0057",
+      "key_id": "key-light-044",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "98c4d082c9558e5c35aefb03f044a6ac3be541e8bbc5b70d746b6c636b7dce00",
+      "source_id": "src-0056",
+      "subject": "entity-01-02"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0058",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "7b1869624b74130af021a66d994edcca355b67eb3d6efe678e7eb4669c55d9f6",
+      "source_id": "src-0057",
+      "subject": "entity-01-02"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0059",
+      "key_id": "key-light-045",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "586831dade001ea44800673346fcdca878bbac6e99fa7baa32ba4ba650de941e",
+      "source_id": "src-0058",
+      "subject": "entity-01-02"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0060",
+      "key_id": "key-light-046",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "27d41bc7d65f450e00db02b7b2c6afe23d9b072b7180e735d3d71f05b5f4656a",
+      "source_id": "src-0059",
+      "subject": "entity-01-02"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0061",
+      "key_id": "key-light-047",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "a4ff123ff884b7d90acb6b05152e3ea64e9767028d9caa04a364be07bab30b97",
+      "source_id": "src-0060",
+      "subject": "entity-01-02"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0062",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "bfa8554e9adcedc148aec9baeb3e3fdfbc59e0432449b4d9c8db2943f72072b0",
+      "source_id": "src-0061",
+      "subject": "entity-01-02"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0063",
+      "key_id": "key-light-048",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "d4a8d7c8efcf7c9203c1b0828a9e07c92641387c2d6258c6920697f635940db7",
+      "source_id": "src-0062",
+      "subject": "entity-01-03"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0064",
+      "key_id": "key-light-049",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "650b0be032e9d3f1856f9d5a639edbd38d675f46e9f4d5a327a07a6b037d12b1",
+      "source_id": "src-0063",
+      "subject": "entity-01-03"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0065",
+      "key_id": "key-light-050",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "0d3279b579e9c62661d0529364554ec408421c9ae9065d1299e3429a0ea46d23",
+      "source_id": "src-0064",
+      "subject": "entity-01-03"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0066",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "b152abad1d61e988fc309fbcd374cd124890d6293188553509a76f19503655ae",
+      "source_id": "src-0065",
+      "subject": "entity-01-03"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0067",
+      "key_id": "key-light-051",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "a5dabb5f8dcd11cd03954bb2b66c49ecd3eb758a57dfe4fd9eeeec7f0a7b045e",
+      "source_id": "src-0066",
+      "subject": "entity-01-03"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0068",
+      "key_id": "key-light-052",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "be20ee5d4ece9a5dff76c4d5c24c8aac56ad6eea8d889cffb443940a122b2c4a",
+      "source_id": "src-0067",
+      "subject": "entity-01-03"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0069",
+      "key_id": "key-light-053",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "e70b80e33cc2f80c6f9b4bc47bb0c264991d7661ab20b7cc52106e2350b3b6e9",
+      "source_id": "src-0068",
+      "subject": "entity-01-04"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0070",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "bdc4a20c1758731734f61b26c51ecd1c1d042a991bb78cad0e06f0ba4f0162db",
+      "source_id": "src-0069",
+      "subject": "entity-01-04"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0071",
+      "key_id": "key-light-054",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "d93530e03e190ddc5d5a32725e8578f57b24600f0cd10785a44e5d967cff3c6d",
+      "source_id": "src-0070",
+      "subject": "entity-01-04"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0072",
+      "key_id": "key-light-055",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "f9b9232ba9bb037fd66203f32d1e8247f7433eb5763ac513b77e687e747d17bf",
+      "source_id": "src-0071",
+      "subject": "entity-01-04"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0073",
+      "key_id": "key-light-056",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "b693e087430481b34dcb229d35a49b4b9a3926c2a88e1f6efec6013c6c2916c1",
+      "source_id": "src-0072",
+      "subject": "entity-01-04"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0074",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "f37273615c91abfdc91c8cc6de2a8776ddcfc019b881ea76c49e73b4a95ae238",
+      "source_id": "src-0073",
+      "subject": "entity-01-04"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0075",
+      "key_id": "key-light-057",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "2c8e2bab6e4208e78928ce808818cdfeda1214c8ac0a3eed1e768b2452a1ceda",
+      "source_id": "src-0074",
+      "subject": "entity-01-05"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0076",
+      "key_id": "key-light-058",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "60fe614245a9086394e0a79a895b59a1581e2d00eb361f5dbc1df029e16b3408",
+      "source_id": "src-0075",
+      "subject": "entity-01-05"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0077",
+      "key_id": "key-light-059",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "5491a373fd6e7957062d53bf61da5d2db4d5541bdf5fcb1a7526d71314b12b55",
+      "source_id": "src-0076",
+      "subject": "entity-01-05"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0078",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "94fa8061b232d189b12a6f2120efdcbbc594173bc0a4a71f8b5f02df80684edc",
+      "source_id": "src-0077",
+      "subject": "entity-01-05"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0079",
+      "key_id": "key-light-060",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "da3fe5f5a643849a1aa0f5b0a215dcd5367a5c436ef4298cc2c06f243cce0fcf",
+      "source_id": "src-0078",
+      "subject": "entity-01-05"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0080",
+      "key_id": "key-light-061",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "70600fc8aa98e646455414b02245cd4a628dc316d73de80a6d302654ae87f5bd",
+      "source_id": "src-0079",
+      "subject": "entity-01-05"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0081",
+      "key_id": "key-light-062",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "251d56e5cc0b8511e49a49e179624123def2b7929fdcb62987504571d26d0bc1",
+      "source_id": "src-0080",
+      "subject": "entity-01-f-expired"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 999700,
+      "id": "B0082",
+      "key_id": "key-light-063",
+      "nbf": 999100,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "6e537d09dcc584b03dd9f4c661ad9beaaa25045a7390eccf60a358ce88ce24f2",
+      "source_id": "src-0081",
+      "subject": "entity-01-f-expired"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0083",
+      "key_id": "key-light-064",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "e9ad29ced5a88c583c31771887230d876e87c493e076d6b6e1a7946b32b2ca31",
+      "source_id": "src-0082",
+      "subject": "entity-01-f-corrupt"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0084",
+      "key_id": "key-light-065",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "eb43bd6e656d167b8e72c00f026c47d7ce1a85f8f4108daaa18bf889255d8914",
+      "source_id": "src-0083",
+      "subject": "entity-01-f-corrupt"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0085",
+      "key_id": "key-light-066",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "aac098997b9c495f021431cc6807092f8457ff48b5995c731f8327d7a1111ebb",
+      "source_id": "src-0084",
+      "subject": "entity-01-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0086",
+      "key_id": "key-light-067",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "3a0579387aa9d3e1fa172c2dce1c4a737c1dcd309d14049c598d1fc2df362dee",
+      "source_id": "src-0085",
+      "subject": "entity-01-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0087",
+      "key_id": "key-light-068",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "6681d571003341969f6d12422b12c5891e9f537fcb4ab073924d770124d1355c",
+      "source_id": "src-0086",
+      "subject": "entity-01-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g01",
+      "exp": 1000100,
+      "id": "B0088",
+      "key_id": "key-light-069",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "889cc966062ad2e355b90dbb6b48373daaf4bb7869b0a59fb00ed6680937814c",
+      "source_id": "src-0086",
+      "subject": "entity-01-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0089",
+      "key_id": "key-light-070",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "10d19a85f35b5d95a8a0f219dd97e2ea8d6d6f7b3d389652ecf52ac87f79d4c0",
+      "source_id": "src-0087",
+      "subject": "entity-02-00"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0090",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "a548c221c15d3f14f4ceb5033d2dd03eef8806423064ab856d4f39e5e09bd48d",
+      "source_id": "src-0088",
+      "subject": "entity-02-00"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0091",
+      "key_id": "key-light-071",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "7215c2343d6a1de40b2f893b36ca545c2d2828e0fc8534617f3a1736f6a7d3d6",
+      "source_id": "src-0089",
+      "subject": "entity-02-00"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0092",
+      "key_id": "key-light-072",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "11c5b817a4f7b07f48913688817ea4188173f3ee3fd1fa037fee30996a9326cd",
+      "source_id": "src-0090",
+      "subject": "entity-02-00"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0093",
+      "key_id": "key-light-073",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "edd41a2174b3daf384e4acac1a5925792e7e30347e37aa8c79050b19b66bc99f",
+      "source_id": "src-0091",
+      "subject": "entity-02-00"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0094",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "3537c186114f93a352c693077be1474e8db0021a51c060ff26c2b27f817ccdb5",
+      "source_id": "src-0092",
+      "subject": "entity-02-00"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0095",
+      "key_id": "key-light-074",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "426a175a4061a560fa96ba874b94c8603a94ed4c1b8668c0a1496976d11c46f0",
+      "source_id": "src-0093",
+      "subject": "entity-02-01"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0096",
+      "key_id": "key-light-075",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "81c2022f350c7321306dd486099613324a04df4be490223dbb96078ebfbaf100",
+      "source_id": "src-0094",
+      "subject": "entity-02-01"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0097",
+      "key_id": "key-light-076",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "47e6d9d72ae67c13e06e52fbf18049bad971c8e8a357540c70e245044587a844",
+      "source_id": "src-0095",
+      "subject": "entity-02-01"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0098",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "84bfd61467e538c71588bd60050db536c75063117fd64e5b5d151aa7ce22158f",
+      "source_id": "src-0096",
+      "subject": "entity-02-01"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0099",
+      "key_id": "key-light-077",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "b4aab2ecb389fc69304f3e2e3103f90a6f9ad41e4ca480764d7f48202644d70b",
+      "source_id": "src-0097",
+      "subject": "entity-02-01"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0100",
+      "key_id": "key-light-078",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "84b9cd0b19f16c05b23d70e37aa8d8c077eb175bb499e595224e4a87e224e5b3",
+      "source_id": "src-0098",
+      "subject": "entity-02-01"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0101",
+      "key_id": "key-light-079",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "18af529fd518d257a3f211c904b9cb812f8a53ad2808d8842e4e13fbda608b54",
+      "source_id": "src-0099",
+      "subject": "entity-02-02"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0102",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "1038500ce79360823112a7210fe44aa6f9f59904f1f22ca5060ea5033f6c78b6",
+      "source_id": "src-0100",
+      "subject": "entity-02-02"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0103",
+      "key_id": "key-light-080",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "346aa32ae126c6725cb185af0bfc106d74a7b62ed5a858af1e53a42a7df17c1c",
+      "source_id": "src-0101",
+      "subject": "entity-02-02"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0104",
+      "key_id": "key-light-081",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "448cb59f56025ad417d839baa0e34af56883a8214ff5d0290c4dfb6e5deccaaa",
+      "source_id": "src-0102",
+      "subject": "entity-02-02"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0105",
+      "key_id": "key-light-082",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "ec9a2b5362b5e2b8f592d7753a8911ee526d6f9fa7b75bfc2357a1b3b5a53f8d",
+      "source_id": "src-0103",
+      "subject": "entity-02-02"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0106",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "ccb2420ec7ee275ee240096e518bd75ce28c1dd55f0204ff00448e4121f91df3",
+      "source_id": "src-0104",
+      "subject": "entity-02-02"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0107",
+      "key_id": "key-light-083",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "76d4310790baaed14085f40d4d41b4981401981b1bd625c7ccf49289f79f25ff",
+      "source_id": "src-0105",
+      "subject": "entity-02-03"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0108",
+      "key_id": "key-light-084",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "39a8c92fdaaff72306256b4f7d5bee7935bd7c6e0ce90042110b7e99c278af55",
+      "source_id": "src-0106",
+      "subject": "entity-02-03"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0109",
+      "key_id": "key-light-085",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "fbcafaaa71db2fe7b46b310b02decf2a0db8aea019b9142eeebc9084c8e88882",
+      "source_id": "src-0107",
+      "subject": "entity-02-03"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0110",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "6db160cd423fc48eddc873f9bd8aeb2680a0bdaaf0a96e720b66f3d98bfcebe3",
+      "source_id": "src-0108",
+      "subject": "entity-02-03"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0111",
+      "key_id": "key-light-086",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "c4793dbf36277f81430f25d9ad2be859c573c783312c40dd6a2459be16372173",
+      "source_id": "src-0109",
+      "subject": "entity-02-03"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0112",
+      "key_id": "key-light-087",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "1c194d235f6f09a64da80be34eb71e2737c1e80d5b15c80a7f4a633990d38d0b",
+      "source_id": "src-0110",
+      "subject": "entity-02-03"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0113",
+      "key_id": "key-light-088",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "1eadb786388cfd42a1bfb5c5f7536abce2046d207dd01409909a28194b6f28d4",
+      "source_id": "src-0111",
+      "subject": "entity-02-04"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0114",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "614b164e927f675942f851c24a940fe6f72707a710d8da05270c42482d930116",
+      "source_id": "src-0112",
+      "subject": "entity-02-04"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0115",
+      "key_id": "key-light-089",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "0fe7ae98f007580731a82ed8929e80b18f15122f6a3a2361500a07b43b2c77f1",
+      "source_id": "src-0113",
+      "subject": "entity-02-04"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0116",
+      "key_id": "key-light-090",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "1975425d40491f98ebbb25d262cb7370464d1d9a13bfb6032e6c4b854ca05b94",
+      "source_id": "src-0114",
+      "subject": "entity-02-04"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0117",
+      "key_id": "key-light-091",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "8522aca8010133d31c3a0880c3edd9f961b181ce728e259ec3dcd6fe434be6b3",
+      "source_id": "src-0115",
+      "subject": "entity-02-04"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0118",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "9fd630a04fc561d1589399a06172aafc39a30423125831574642eeebc7ef54c2",
+      "source_id": "src-0116",
+      "subject": "entity-02-04"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0119",
+      "key_id": "key-light-092",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "a59202ff54eb6e4c58a725901767bb5f1fc7c7051dc798028486f79c79c6d096",
+      "source_id": "src-0117",
+      "subject": "entity-02-05"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0120",
+      "key_id": "key-light-093",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "5e4e139b2c18d3403d53cf0d5523ece26ce2eead675176e164e485bb5c4791b4",
+      "source_id": "src-0118",
+      "subject": "entity-02-05"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0121",
+      "key_id": "key-light-094",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "46e776e56b4ffbfdb3e2c0ac56346d2790fd45dae8fd4b7e517e2c10be91395c",
+      "source_id": "src-0119",
+      "subject": "entity-02-05"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0122",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "429aac3e9a7080f5ffe630e9bba828a6a4fce46b02249d3538b072e4d85a8681",
+      "source_id": "src-0120",
+      "subject": "entity-02-05"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0123",
+      "key_id": "key-light-095",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "3971a3fb9390dcebf9678ba9aa46c0e66a1b09a19c1c67928e1aefe2adad6e69",
+      "source_id": "src-0121",
+      "subject": "entity-02-05"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0124",
+      "key_id": "key-light-096",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "5d3ba9c455a7c100e5363d266a0196919c477afa8d6ecbd8d5f66075ffc5fdd4",
+      "source_id": "src-0122",
+      "subject": "entity-02-05"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0125",
+      "key_id": "key-light-097",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "ecad6dd3690683976677f52b1d80a1115476bf55e81e597ec988f623197f2146",
+      "source_id": "src-0123",
+      "subject": "entity-02-f-expired"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 999700,
+      "id": "B0126",
+      "key_id": "key-light-098",
+      "nbf": 999100,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "94601c58e4e14ad4ab31811eaae4a19a30eee927c58c14648a171962dad94155",
+      "source_id": "src-0124",
+      "subject": "entity-02-f-expired"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0127",
+      "key_id": "key-light-099",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "5a03bc3a5fb3e29cded3c52ad7d447e2bbde7e1fbc900da22bf2946f294edbe0",
+      "source_id": "src-0125",
+      "subject": "entity-02-f-corrupt"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0128",
+      "key_id": "key-light-100",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "68f32d3cadab67acbc5cb70b85823e0ca937153ac8934b8c2eafe2ea9504347d",
+      "source_id": "src-0126",
+      "subject": "entity-02-f-corrupt"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0129",
+      "key_id": "key-light-101",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "2115bec7a1941bb5ad34987538d2294a93a305209ff7ce1cb8f6a230d1fb8860",
+      "source_id": "src-0127",
+      "subject": "entity-02-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0130",
+      "key_id": "key-light-102",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "654ecdb2d9cb26d15f420415882780bc1125af84b8e654cfdf1fe1924889672c",
+      "source_id": "src-0128",
+      "subject": "entity-02-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0131",
+      "key_id": "key-light-103",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "7f4bc0fe62557688567062a4a171ab0da6cfa9e4dbbef437776b1989f4a66845",
+      "source_id": "src-0129",
+      "subject": "entity-02-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g02",
+      "exp": 1000100,
+      "id": "B0132",
+      "key_id": "key-light-104",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "f789030ecd2b15b2ae42c5525481a3a5e4fe619a51477af8cd309724965ccfa6",
+      "source_id": "src-0129",
+      "subject": "entity-02-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0133",
+      "key_id": "key-light-105",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "aad5a1315bb822cb98fcc77bbcdb564c4ccc679993bd46b3637bb07ca31701d5",
+      "source_id": "src-0130",
+      "subject": "entity-03-00"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0134",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "a1b31be55215c675ed9455ed2e1e65e9bccd8d248a1fb85b747d554eed01fee8",
+      "source_id": "src-0131",
+      "subject": "entity-03-00"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0135",
+      "key_id": "key-light-106",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "2d8cbc0827378c04991e39595263de5adafaf05d420bd0b0578c703d514a5ee3",
+      "source_id": "src-0132",
+      "subject": "entity-03-00"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0136",
+      "key_id": "key-light-107",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "d82797da2f56d7cfbf1d6a67299f9d246fafa87786b3424ac7ca50a2ed8a959d",
+      "source_id": "src-0133",
+      "subject": "entity-03-00"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0137",
+      "key_id": "key-light-108",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "95fffec77f66240f0974498dc2a20e19fcd41f18c8ea95caea1893a6f311d078",
+      "source_id": "src-0134",
+      "subject": "entity-03-00"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0138",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "1e6bc9b1ec8c657b8e2df621bcb7fc0bda24ccbbc6f1969415a724409e17b3c9",
+      "source_id": "src-0135",
+      "subject": "entity-03-00"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0139",
+      "key_id": "key-light-109",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "cf6d2554d16212e04784d260aa70c270e0f6347ced129d3fd91a37df062e33b4",
+      "source_id": "src-0136",
+      "subject": "entity-03-01"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0140",
+      "key_id": "key-light-110",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "a7f7801b859d8941e3e4602775bfb002e6dd78d435f28ef472a81a991ffa3e1f",
+      "source_id": "src-0137",
+      "subject": "entity-03-01"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0141",
+      "key_id": "key-light-111",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "af4d2a10b41bdbeeecf181d17901e7c92862db83eb34259e3658930eac9bc739",
+      "source_id": "src-0138",
+      "subject": "entity-03-01"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0142",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "78304ba0e7094364d4e30e7b3ac14afd373c846853dcfc0e7a0e760754655ef9",
+      "source_id": "src-0139",
+      "subject": "entity-03-01"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0143",
+      "key_id": "key-light-112",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "69c5d1a2f03a110c98c31e5412bcdfc756420a7e5dcf3f38a54f3fedcd2a1b47",
+      "source_id": "src-0140",
+      "subject": "entity-03-01"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0144",
+      "key_id": "key-light-113",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "f80e479cc899f464f961ab0d84ffadc024a5df652cbeee69c86642c8d979952f",
+      "source_id": "src-0141",
+      "subject": "entity-03-01"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0145",
+      "key_id": "key-light-114",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "c1aacc0af4c41f6d6cf1f484f0123de23ce41e36f732eaa00cacde2f963d88a6",
+      "source_id": "src-0142",
+      "subject": "entity-03-02"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0146",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "5181dec8f9741818c862da093f3f2cdb685740ef05f5119dcac1bfd1bbcd15a8",
+      "source_id": "src-0143",
+      "subject": "entity-03-02"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0147",
+      "key_id": "key-light-115",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "de0d337c33320182361cbad151abcce11c884312260869d9eee779bcc3020f8d",
+      "source_id": "src-0144",
+      "subject": "entity-03-02"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0148",
+      "key_id": "key-light-116",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "55b71f223608a394d0745f757dd0995c2f469d819910436160434364eed0e23f",
+      "source_id": "src-0145",
+      "subject": "entity-03-02"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0149",
+      "key_id": "key-light-117",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "a392ef4699ecb73ff15c98787a7d334edc22173247b35fe2d43d75adc7caeda5",
+      "source_id": "src-0146",
+      "subject": "entity-03-02"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0150",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "465bae5f6914ae1402ab958929ecbdb83f08513fc9b7365e2a63ad74ed07adc4",
+      "source_id": "src-0147",
+      "subject": "entity-03-02"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0151",
+      "key_id": "key-light-118",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "6a0bfdcc94fd1c1737949b18aa0e91f1dcd2f7ca35bd0b3424b2897cf53e23fc",
+      "source_id": "src-0148",
+      "subject": "entity-03-03"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0152",
+      "key_id": "key-light-119",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "3d89c9a42edbd9fc3f7f4bf04e7368f86e4c0dc1d5db96844546715eaa53f328",
+      "source_id": "src-0149",
+      "subject": "entity-03-03"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0153",
+      "key_id": "key-light-120",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "035510ea0fe860d6a172202b2404062812bb73dedebe98599ea557a390c2af60",
+      "source_id": "src-0150",
+      "subject": "entity-03-03"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0154",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "1d4512627c6d9d31db2c561fae5c79dc11d64906a70477d865c5582fb6c7c893",
+      "source_id": "src-0151",
+      "subject": "entity-03-03"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0155",
+      "key_id": "key-light-121",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "c52947a9bed7960be6902e8aa4246dadd1e0f6af8cee77c9693ea1d52fbf739c",
+      "source_id": "src-0152",
+      "subject": "entity-03-03"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0156",
+      "key_id": "key-light-122",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "05c5ff78fb305dc048a313445f880546cef62dbd008106905442c7e5ef1e2c8d",
+      "source_id": "src-0153",
+      "subject": "entity-03-03"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0157",
+      "key_id": "key-light-123",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "d4e28135288d6620a0d812d210db4c87c78e89462ec94878dd81529333af912f",
+      "source_id": "src-0154",
+      "subject": "entity-03-04"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0158",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "fe3f93afeaf01ab85d7ec99409b331fbc27965f9b4f9eec7b5aab019f699a776",
+      "source_id": "src-0155",
+      "subject": "entity-03-04"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0159",
+      "key_id": "key-light-124",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "c05e93c8f81695991dea287c3c1ca705d64760c665c2cb28a87c9a4d94566031",
+      "source_id": "src-0156",
+      "subject": "entity-03-04"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0160",
+      "key_id": "key-light-125",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "7b32bfd0d91f5668043fbfab0bbac2cb904bca88871318dc138a4b364fd11b5e",
+      "source_id": "src-0157",
+      "subject": "entity-03-04"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0161",
+      "key_id": "key-light-126",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "75dbadcc2af3ff3636e2398b397b4fed7500f1ba8d5855e7d5c6adda1a2a7eed",
+      "source_id": "src-0158",
+      "subject": "entity-03-04"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0162",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "7e7b7853f5d526faa6be913664c368f716374701a9c366295c62c547809ff997",
+      "source_id": "src-0159",
+      "subject": "entity-03-04"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0163",
+      "key_id": "key-light-127",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "bb74eff75a0a8f57d6ca66714e2597f3fd1bd6670aa5e02be68b336ad8be00a6",
+      "source_id": "src-0160",
+      "subject": "entity-03-05"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0164",
+      "key_id": "key-light-128",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "d313700ca1a06de51ff4c303cf245810f622f46f61d44e0f6b5a6dd2cac27dba",
+      "source_id": "src-0161",
+      "subject": "entity-03-05"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0165",
+      "key_id": "key-light-129",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "9575db3c042166ecf7d8d31a0df2e7d00dcb1e95f0fa9e054948cc94356db53a",
+      "source_id": "src-0162",
+      "subject": "entity-03-05"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0166",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "0a07011ab6a3bd66b899b32922542e19be2b7f3199d4e9161008e87d85dfce98",
+      "source_id": "src-0163",
+      "subject": "entity-03-05"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0167",
+      "key_id": "key-light-130",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "26b26ee7a27535e50118795b71267915901c70f3172dd7d77c37df0900b5491a",
+      "source_id": "src-0164",
+      "subject": "entity-03-05"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0168",
+      "key_id": "key-light-131",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "14779ef226d56a40f2435a71271a78d6da11673a518b3bfc65f000d58d2bc295",
+      "source_id": "src-0165",
+      "subject": "entity-03-05"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0169",
+      "key_id": "key-light-132",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "6aa61f036f4a39367697b56033b9935ec1e4cc1961f2a89c093185289f66c30a",
+      "source_id": "src-0166",
+      "subject": "entity-03-f-expired"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 999700,
+      "id": "B0170",
+      "key_id": "key-light-133",
+      "nbf": 999100,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "3b2f5a7486c7df16cd34af0fd32e0243929aefbf2fb8a4e02fad57eea667bd46",
+      "source_id": "src-0167",
+      "subject": "entity-03-f-expired"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0171",
+      "key_id": "key-light-134",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "bc9f08b8fa0835a25120089fdcbe040fabd8c1c49a33cd95f6a73b5da69d30b0",
+      "source_id": "src-0168",
+      "subject": "entity-03-f-corrupt"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0172",
+      "key_id": "key-light-135",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "fa220c33033f942298817f5fb38648d2a83c743af7d5da93e2995b4a977be870",
+      "source_id": "src-0169",
+      "subject": "entity-03-f-corrupt"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0173",
+      "key_id": "key-light-136",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "d4644a5c469041b9f4fefccd92e8358f63a286cc7c3858393c4eea68138cc1a8",
+      "source_id": "src-0170",
+      "subject": "entity-03-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0174",
+      "key_id": "key-light-137",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "8048815805ef3d9d8ed1d1f5169fb0cca9d629fc827a9ce2da1d336225723172",
+      "source_id": "src-0171",
+      "subject": "entity-03-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0175",
+      "key_id": "key-light-138",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "0b6a7434de75db6331bebe00ac6cb20728c3d64699baf36d0ffd65c22cf5c25a",
+      "source_id": "src-0172",
+      "subject": "entity-03-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g03",
+      "exp": 1000100,
+      "id": "B0176",
+      "key_id": "key-light-139",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "a940e088103bc47d4b50972c0ae8ae3a1d3b05efcd1b10e91d572faad91f7076",
+      "source_id": "src-0172",
+      "subject": "entity-03-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0177",
+      "key_id": "key-light-140",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "b387642b2a535cbd30d029d554f9f042f3c2fb66643e8a4e18d73133a3784d2a",
+      "source_id": "src-0173",
+      "subject": "entity-04-00"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0178",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "74259bc849956ff395af49fc3e53cfa7edd401326be1b37572315cdd7be56094",
+      "source_id": "src-0174",
+      "subject": "entity-04-00"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0179",
+      "key_id": "key-light-141",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "083ed9b4327a81fe5462bccf48716b9e7099e1c738b97f231441e5ff6cafa5d6",
+      "source_id": "src-0175",
+      "subject": "entity-04-00"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0180",
+      "key_id": "key-light-142",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "73844fa33dec40af3b1e6b41466173ba5a7bbc928a787dd31b2c6c7ddc99b128",
+      "source_id": "src-0176",
+      "subject": "entity-04-00"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0181",
+      "key_id": "key-light-143",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "c0289ab3b1fae7e611c30a8b63d9eac162bed39e3f1d9efdf723f5ccc5e17920",
+      "source_id": "src-0177",
+      "subject": "entity-04-00"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0182",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "797831b9790dfb47185dcfaf266018139a29cec2459a89c7f662a51f4fd6daa8",
+      "source_id": "src-0178",
+      "subject": "entity-04-00"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0183",
+      "key_id": "key-light-144",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "da69891b3cb3aab11ebf7370a3f89799b920144068b8503b192501bb9d467300",
+      "source_id": "src-0179",
+      "subject": "entity-04-01"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0184",
+      "key_id": "key-light-145",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "338621381f44fbf87d5384426fb33639b577ddce06fdad9b9e07cb80180d5fc6",
+      "source_id": "src-0180",
+      "subject": "entity-04-01"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0185",
+      "key_id": "key-light-146",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "47792eb786dba9e49cd7ea014862e6b51d0104de9edf7f669dbd8cec901347dd",
+      "source_id": "src-0181",
+      "subject": "entity-04-01"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0186",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "daf4a642227a03e940aae0d5f6baa3abd51537f20e69244419ce4a161ec64787",
+      "source_id": "src-0182",
+      "subject": "entity-04-01"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0187",
+      "key_id": "key-light-147",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "9eab776073545e5d628bd5ed9cdef7f806824a1934428d0f1789a85ec7ca4fe1",
+      "source_id": "src-0183",
+      "subject": "entity-04-01"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0188",
+      "key_id": "key-light-148",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "463fcce7fe9f506908ff5fca1736235ff2f8eef237f6c9a19733a91f8d67a88a",
+      "source_id": "src-0184",
+      "subject": "entity-04-01"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0189",
+      "key_id": "key-light-149",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "3199464a741e2ef24cab0a4ca3539acd5ab704da70a626bd3f4a25abe5542876",
+      "source_id": "src-0185",
+      "subject": "entity-04-02"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0190",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "8d4a41cdad627b8bee09b027a1ffb78a16420970809819cfc3e1bef3e95ccb54",
+      "source_id": "src-0186",
+      "subject": "entity-04-02"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0191",
+      "key_id": "key-light-150",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "710f6bbbfb556a9f2326c575ce31f2f6d5bd7566ae43314666fabb4ef2e679f2",
+      "source_id": "src-0187",
+      "subject": "entity-04-02"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0192",
+      "key_id": "key-light-151",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "0d20f446c90062f684dd954f4eb371ae6da1ecabb78a26d8c780631573a11322",
+      "source_id": "src-0188",
+      "subject": "entity-04-02"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0193",
+      "key_id": "key-light-152",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "3a3b04590fdc29cefa77adcb84108acd1bb406aa9973dd03a16d688474746738",
+      "source_id": "src-0189",
+      "subject": "entity-04-02"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0194",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "fc637357d85f1a50fc72471af1f0cb0252184e58e997e9e9548bfe555126b5c7",
+      "source_id": "src-0190",
+      "subject": "entity-04-02"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0195",
+      "key_id": "key-light-153",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "d2a3ed5071294a5511cc4ee7a42e3e09982caa4688904152a711c62bfc93297f",
+      "source_id": "src-0191",
+      "subject": "entity-04-03"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0196",
+      "key_id": "key-light-154",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "99f3f644d15e8b18bb5092be4750f0cc7266438e613884da227522c172cbe577",
+      "source_id": "src-0192",
+      "subject": "entity-04-03"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0197",
+      "key_id": "key-light-155",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "ca746a8e2d65eb3c0359200827b28ae4ebddfef7ead604458ec9a6ce7ed05791",
+      "source_id": "src-0193",
+      "subject": "entity-04-03"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0198",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "ba475a9f87fe6acee41092d32633c91794be5b9e3d5fac2df5b02c5af4b9b9b4",
+      "source_id": "src-0194",
+      "subject": "entity-04-03"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0199",
+      "key_id": "key-light-156",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "ff7968454033ed7b37c68cadcb653f11e229fddcf1b439a67c4da5953d199d6a",
+      "source_id": "src-0195",
+      "subject": "entity-04-03"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0200",
+      "key_id": "key-light-157",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "1e4c1b0b0fc305923f39c8a88b42e2ad42acb590ce6223686188a0f4de1a0838",
+      "source_id": "src-0196",
+      "subject": "entity-04-03"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0201",
+      "key_id": "key-light-158",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "5f7af19428870bebc5dbc982d3dd46199f8cb38f8d230b58b8adbec097b0b0a6",
+      "source_id": "src-0197",
+      "subject": "entity-04-04"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0202",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "d374bd96901a2f4f05393486deff2da72045e1a8ff92c40e7769dde5e43fd3e3",
+      "source_id": "src-0198",
+      "subject": "entity-04-04"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0203",
+      "key_id": "key-light-159",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "054665003ae29447498563764c533e669bbfe6a0b8d9e9628155f1c0a6f90e39",
+      "source_id": "src-0199",
+      "subject": "entity-04-04"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0204",
+      "key_id": "key-light-160",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "b36dc6d85576f72861921cd3d7afda05b783b3275282c5cc7f263ab52c3409c1",
+      "source_id": "src-0200",
+      "subject": "entity-04-04"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0205",
+      "key_id": "key-light-161",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "626cfc7dde586efc88561a305cbc863a29df5b2c011e6f6bc4da74c5384af046",
+      "source_id": "src-0201",
+      "subject": "entity-04-04"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0206",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "e8d2943f85783a552237cb6eba432ce88c70d03082c029d638d7e4223ebb6db6",
+      "source_id": "src-0202",
+      "subject": "entity-04-04"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0207",
+      "key_id": "key-light-162",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "d7d42fe10b38465a3b951626ae90429ed568ac352dbb404e1cea49de34f3722e",
+      "source_id": "src-0203",
+      "subject": "entity-04-05"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0208",
+      "key_id": "key-light-163",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "eb937a0ad05775f16dcd9b52d52969cd2214401d4567bdc865165830f7e87d90",
+      "source_id": "src-0204",
+      "subject": "entity-04-05"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0209",
+      "key_id": "key-light-164",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "abe1c628d1f9f268d46ff3e3acd9b275dd98cddb1bb8960769ab40041bf52409",
+      "source_id": "src-0205",
+      "subject": "entity-04-05"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0210",
+      "key_id": "key-heavy-00",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "6499f3049cf0539f79c30b8655723060803078e990f40f0d4bf3cecca6dff24f",
+      "source_id": "src-0206",
+      "subject": "entity-04-05"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0211",
+      "key_id": "key-light-165",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "45e59c7c194e136081b542e5f2fdecc4364086a91a5eb593fb85527a1bd0e848",
+      "source_id": "src-0207",
+      "subject": "entity-04-05"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0212",
+      "key_id": "key-light-166",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "7d6f5a932f7165b72536ac98d871a3e557d700febf6b7f32e08494babef58c80",
+      "source_id": "src-0208",
+      "subject": "entity-04-05"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0213",
+      "key_id": "key-light-167",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "1de3e792597163edb475aa8542688559dd4858bace2aaea11b5555d8f72e1125",
+      "source_id": "src-0209",
+      "subject": "entity-04-f-expired"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 999700,
+      "id": "B0214",
+      "key_id": "key-light-168",
+      "nbf": 999100,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "5664203488294c0fd700209c0838e5a526e20eebbcf470ffe3ecac338bf07af0",
+      "source_id": "src-0210",
+      "subject": "entity-04-f-expired"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0215",
+      "key_id": "key-light-169",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "7d4e68d7294bce9d741e1b3402b557330200f7e5189dd32ed7cd72a0265857d0",
+      "source_id": "src-0211",
+      "subject": "entity-04-f-corrupt"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0216",
+      "key_id": "key-light-170",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "8c6628a7c2906deaa704b46f8c649b25a5c0727c8070b1574eda87182773508c",
+      "source_id": "src-0212",
+      "subject": "entity-04-f-corrupt"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0217",
+      "key_id": "key-light-171",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "e78669ecd86184305997dff03328f9f20dde009e43406fab37ab7cbf85a4f47a",
+      "source_id": "src-0213",
+      "subject": "entity-04-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0218",
+      "key_id": "key-light-172",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "e46002048e58be04a6efee94a47fd38c1568dcd62708a026ae8c6f1ac2ee0cce",
+      "source_id": "src-0214",
+      "subject": "entity-04-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0219",
+      "key_id": "key-light-173",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "173716f583c393781fa74f8e5c4a6dbe682f01efcb70bf8af159efe505680568",
+      "source_id": "src-0215",
+      "subject": "entity-04-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g04",
+      "exp": 1000100,
+      "id": "B0220",
+      "key_id": "key-light-174",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "70d7ed4d0fc607ec2ac7167560157c30050e3e69914cc8e918cdc54987375449",
+      "source_id": "src-0215",
+      "subject": "entity-04-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0221",
+      "key_id": "key-light-175",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "edc87fe8276e540b82a6c5dff62c6449d475f305d47b63eae659a9749549557f",
+      "source_id": "src-0216",
+      "subject": "entity-05-00"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0222",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "af6977d9b0c4ee1d8134b8f88daa48a83b4c3618b8b4e16ee3cbb7f9655fca45",
+      "source_id": "src-0217",
+      "subject": "entity-05-00"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0223",
+      "key_id": "key-light-176",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "8ef32fd3668ff5f1608d59ffa9572f9cdd1c8df57a0ff4afba94f6500dc0a0cb",
+      "source_id": "src-0218",
+      "subject": "entity-05-00"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0224",
+      "key_id": "key-light-177",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "56d18db5a0705ebf9638eec2448a4832c9e7b79697b8884a2ae9ab59182a5e32",
+      "source_id": "src-0219",
+      "subject": "entity-05-00"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0225",
+      "key_id": "key-light-178",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "c822b9793cad952fc4f6d8609fe7d487aaa35e5fdf849730768f8483563c5e1e",
+      "source_id": "src-0220",
+      "subject": "entity-05-00"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0226",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "902002142b781c95a54cd8722a491f9b037701c5bcc8c6a5fb3e29b74b96a733",
+      "source_id": "src-0221",
+      "subject": "entity-05-00"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0227",
+      "key_id": "key-light-179",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "2c52ff026d835ce9bd3d43bddef7ec8cc9d37c4238de02c0a94a0b860e2bdb0a",
+      "source_id": "src-0222",
+      "subject": "entity-05-01"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0228",
+      "key_id": "key-light-180",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "51f7fabab307a6d6a994afb646cd35705c7b0ebc1ee8d8f36ffe30aeff367e06",
+      "source_id": "src-0223",
+      "subject": "entity-05-01"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0229",
+      "key_id": "key-light-181",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "8c034cc3270a726fb117056951f1a8c5527b456f30c0bfef3cf3b99f1744e4cb",
+      "source_id": "src-0224",
+      "subject": "entity-05-01"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0230",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "4f231cb0ecad00a01f47bc7fbf96bdd5255a33c5360213ec038124b68a8b9a23",
+      "source_id": "src-0225",
+      "subject": "entity-05-01"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0231",
+      "key_id": "key-light-182",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "e0a80ccc0486f32e5c44d7453f5989b9c4be524ed80ee8a1d09a5c89e00ea2e8",
+      "source_id": "src-0226",
+      "subject": "entity-05-01"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0232",
+      "key_id": "key-light-183",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "7252f34bcd444949e9794a59367907dc72803b4699f5ad6c9e569763853c59bc",
+      "source_id": "src-0227",
+      "subject": "entity-05-01"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0233",
+      "key_id": "key-light-184",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "cce96af52496854002a14de8488dd5945a1b37bf92ed748646e12f6a8092c293",
+      "source_id": "src-0228",
+      "subject": "entity-05-02"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0234",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "502bdce6396e621936224e74921a007eea4b1be22af99bd8be11dc83140d4470",
+      "source_id": "src-0229",
+      "subject": "entity-05-02"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0235",
+      "key_id": "key-light-185",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "5b05187a5efcc4ea9b97b9792b8a4d8bfbc09f3de9617118c5f39bff0d7fb760",
+      "source_id": "src-0230",
+      "subject": "entity-05-02"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0236",
+      "key_id": "key-light-186",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "9e2a49abe1e5bb1cc0f1035b488baa4e2aad1f3c8ec914375e74fc29e9323790",
+      "source_id": "src-0231",
+      "subject": "entity-05-02"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0237",
+      "key_id": "key-light-187",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "c5f555c6e9add515e5a05eb69aa5b75c63d6c4c1891867c26af889c13940c915",
+      "source_id": "src-0232",
+      "subject": "entity-05-02"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0238",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "c1f5e987636039ca4c6ff0c50f071a8a36ef47e8e3cf19a367ea3920ac678e91",
+      "source_id": "src-0233",
+      "subject": "entity-05-02"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0239",
+      "key_id": "key-light-188",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "a2d5d8f53134bf9b9e07f11309088b05644c5feb7e7ae71b30590d528ae2ca4f",
+      "source_id": "src-0234",
+      "subject": "entity-05-03"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0240",
+      "key_id": "key-light-189",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "9bf704128fdc35408f0b907fbfbf5782bbe892d8acf0c2f53359728c4be7b8ee",
+      "source_id": "src-0235",
+      "subject": "entity-05-03"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0241",
+      "key_id": "key-light-190",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "9c8e69a3ff158f52424aba6bcf0d692d50bdcb30533ed38caad346503504261f",
+      "source_id": "src-0236",
+      "subject": "entity-05-03"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0242",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "50ecc5b1b4c8175ef84882e109d40465a4a211be2eca2de53b5112304a998482",
+      "source_id": "src-0237",
+      "subject": "entity-05-03"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0243",
+      "key_id": "key-light-191",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "f176253b1820b450be54a2bfb6d17364688ed96045036d9eae0219813237e514",
+      "source_id": "src-0238",
+      "subject": "entity-05-03"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0244",
+      "key_id": "key-light-192",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "0d0f789bb4aa1dd7b400d68326b5cf989a8b45416b35fcc20e72421c88a880a6",
+      "source_id": "src-0239",
+      "subject": "entity-05-03"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0245",
+      "key_id": "key-light-193",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "980e8e62eb1500e4ce38d9360e7744613e6569382c8d86e14a89c99408df0f7f",
+      "source_id": "src-0240",
+      "subject": "entity-05-04"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0246",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "b270a7c1fa962bbee4c1a1c11403df3874c5a52299e81be2bd7c2b77fede9e64",
+      "source_id": "src-0241",
+      "subject": "entity-05-04"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0247",
+      "key_id": "key-light-194",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "574b9b2b3951b3012ed37f7afffe81b9b6fa9e06a28ebf8a432558c391af79fc",
+      "source_id": "src-0242",
+      "subject": "entity-05-04"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0248",
+      "key_id": "key-light-195",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "41b42c26e02ad69f80b1666ac3bcfc442ae40ced7a9069cfddf1d6cf1c83348a",
+      "source_id": "src-0243",
+      "subject": "entity-05-04"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0249",
+      "key_id": "key-light-196",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "05fff0e2a072cc14aa16e52afc7526183de51de4df42ef3149e1504d959bcb28",
+      "source_id": "src-0244",
+      "subject": "entity-05-04"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0250",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "aeb1b0072a0e49fa096c4f819f81355f9f740f9b5c9eaecec744247bcb0de128",
+      "source_id": "src-0245",
+      "subject": "entity-05-04"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0251",
+      "key_id": "key-light-197",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "b023a079b4a8ea38357f3f6ab42dc189eb3734a6bdbca5926e3dee927daef68b",
+      "source_id": "src-0246",
+      "subject": "entity-05-05"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0252",
+      "key_id": "key-light-198",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "85434d456b1d6b00540926b9eb5074297d518ed6a86d588d73d3ec9206ebcb31",
+      "source_id": "src-0247",
+      "subject": "entity-05-05"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0253",
+      "key_id": "key-light-199",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "3e275eb667bcfe0d5250ba72070057a87c94505d93bc112924c23e02a3395c36",
+      "source_id": "src-0248",
+      "subject": "entity-05-05"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0254",
+      "key_id": "key-heavy-01",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "82f4636f832a9a890bc5a9a84b127fcd60daee7d569be220da07be0733f5773b",
+      "source_id": "src-0249",
+      "subject": "entity-05-05"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0255",
+      "key_id": "key-light-200",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "31610fe2cd09eccd1002173d4c99105cd889fe7ba403143a514a0ff125e5c6ce",
+      "source_id": "src-0250",
+      "subject": "entity-05-05"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0256",
+      "key_id": "key-light-201",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "b88dc4bc200f5cd0b8b074ee5ea45be44103abaecd4dd5088ae782e885ae537e",
+      "source_id": "src-0251",
+      "subject": "entity-05-05"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0257",
+      "key_id": "key-light-202",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "89f5eb6aa1fa7abf052186ff638180af9eab3be8ced116a7e621c247cb185950",
+      "source_id": "src-0252",
+      "subject": "entity-05-f-expired"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 999700,
+      "id": "B0258",
+      "key_id": "key-light-203",
+      "nbf": 999100,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "6bfdea05ac4b713cfb39529dfa8b318829bb04988c3d481e94f4bcac9b3de9f4",
+      "source_id": "src-0253",
+      "subject": "entity-05-f-expired"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0259",
+      "key_id": "key-light-204",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "5cc07d6137b98459b0d3736fcf2ea48eb4d5f72665a825017fb08f504c5cb510",
+      "source_id": "src-0254",
+      "subject": "entity-05-f-corrupt"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0260",
+      "key_id": "key-light-205",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "9dcb377129cd89b7f15db76cca2b2c37b23a8a37e1e0b98d6ca9d1fd5b222ffe",
+      "source_id": "src-0255",
+      "subject": "entity-05-f-corrupt"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0261",
+      "key_id": "key-light-206",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "4db5dfb61bff554552d8a48403981770bf6d9e4a3e9f097b4fb9aedf75647a17",
+      "source_id": "src-0256",
+      "subject": "entity-05-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0262",
+      "key_id": "key-light-207",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "3cc447d9e47092539632a0b966547508bcdddb94a2829dd63c84ff75f6adc771",
+      "source_id": "src-0257",
+      "subject": "entity-05-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0263",
+      "key_id": "key-light-208",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "389536fab0cb8523d4f7fdd9c7f36acd1286b22d2be9a8e4a382ecd0875acecc",
+      "source_id": "src-0258",
+      "subject": "entity-05-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g05",
+      "exp": 1000100,
+      "id": "B0264",
+      "key_id": "key-light-209",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "8f692c755aefe424622e9b01ab89499bffee4bee800961851e8d34c49eb0aae3",
+      "source_id": "src-0258",
+      "subject": "entity-05-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0265",
+      "key_id": "key-light-210",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "dadd7bccd6fca546158e1597af0e84f935967d354fe7f6ebc05456eb24e8c66b",
+      "source_id": "src-0259",
+      "subject": "entity-06-00"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0266",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "8a690a59c1dc859542196421829f242857a9dced5237e1815e12a10547480e28",
+      "source_id": "src-0260",
+      "subject": "entity-06-00"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0267",
+      "key_id": "key-light-211",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "1220106daa5f360342ffd0c1e554ec244dd27c6169c58c10a7c29c2afcec3f3d",
+      "source_id": "src-0261",
+      "subject": "entity-06-00"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0268",
+      "key_id": "key-light-212",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "e499d2708e5b5f973363924699b5a40bc4529ca1c04547aeea327b8bbcf794b7",
+      "source_id": "src-0262",
+      "subject": "entity-06-00"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0269",
+      "key_id": "key-light-213",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "83e928f23a0aa0d6e190e8e40cc4130ff6b8303158ba8cad4d3b1cc6562d3a99",
+      "source_id": "src-0263",
+      "subject": "entity-06-00"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0270",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "b9373b9db8b000bdccce8dce4521fe498e7d0ae90c1f0ab16ffc9ddcb0cc7a04",
+      "source_id": "src-0264",
+      "subject": "entity-06-00"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0271",
+      "key_id": "key-light-214",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "88a02307abbbd6c5fff76b75261e51dac2cc497ea9635a838cdb39269cf172a2",
+      "source_id": "src-0265",
+      "subject": "entity-06-01"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0272",
+      "key_id": "key-light-215",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "2fde66f7432e0be5f7828436322ffe5b0694ff2a995c14f65dba9dbec6f1408b",
+      "source_id": "src-0266",
+      "subject": "entity-06-01"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0273",
+      "key_id": "key-light-216",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "3098e688460f1137da382a9c05f9d3ec5ff8463e842163d351b5d2ddc3d43ad5",
+      "source_id": "src-0267",
+      "subject": "entity-06-01"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0274",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "182516525b4d9ca454dddb28036a29f08afb5643d576fcc68edeadd715db83cb",
+      "source_id": "src-0268",
+      "subject": "entity-06-01"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0275",
+      "key_id": "key-light-217",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "a224a9ae739662328efa2d7042d79119c5624f9792f7f5f6c889beb1f4907546",
+      "source_id": "src-0269",
+      "subject": "entity-06-01"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0276",
+      "key_id": "key-light-218",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "0221ecf16673dc7446cfecf7e05640d8cc94899f7e9e1f2aca753430918fa184",
+      "source_id": "src-0270",
+      "subject": "entity-06-01"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0277",
+      "key_id": "key-light-219",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "a581605d4882eb7b7a5a8b1ec57c1a5f7e8fdfe6e0de8c9ace6c37f2ef51e9e6",
+      "source_id": "src-0271",
+      "subject": "entity-06-02"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0278",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "2ac0b441d5ae1ac8d381a17fd328e3ed964a998e9ccbdf84c7b65715aa5e8554",
+      "source_id": "src-0272",
+      "subject": "entity-06-02"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0279",
+      "key_id": "key-light-220",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "a58f368e6cb7107ab15dc629da0e3fb85bb6d56998a118fca77e9bbd27a7942c",
+      "source_id": "src-0273",
+      "subject": "entity-06-02"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0280",
+      "key_id": "key-light-221",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "8a77315d3a4a167106ba9fe352aca4b580665e0ad754c502c61f1d779633d3ec",
+      "source_id": "src-0274",
+      "subject": "entity-06-02"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0281",
+      "key_id": "key-light-222",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "83c6e5eeb9825c37e44ec0acf142b58f381e1da68086a23870bfcf7504a2a61a",
+      "source_id": "src-0275",
+      "subject": "entity-06-02"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0282",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "8b92c449196192d1b09dde6245ea27ea6bc804a12b1e8b3a1f18e54551f40089",
+      "source_id": "src-0276",
+      "subject": "entity-06-02"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0283",
+      "key_id": "key-light-223",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "be9bbee03620365ebc3b106f6eba9e7f919c9e422965bb0843439e7a318565c4",
+      "source_id": "src-0277",
+      "subject": "entity-06-03"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0284",
+      "key_id": "key-light-224",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "aa41aa0d52ce5205bd061f3241e385e01f205403103fce8fe5f63b62d7ed02aa",
+      "source_id": "src-0278",
+      "subject": "entity-06-03"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0285",
+      "key_id": "key-light-225",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "533180185446880c2f5c268d8016bc8e0ca356c67cbe92811b56c1db9d7577e0",
+      "source_id": "src-0279",
+      "subject": "entity-06-03"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0286",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "1a5a0aa9ad843d0e397ca7b02b1b536feea4063ee975c502c841b36b597c5f61",
+      "source_id": "src-0280",
+      "subject": "entity-06-03"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0287",
+      "key_id": "key-light-226",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "fe17859b57e0b186c96bc63bde70f37572655616f23c01817cab807f73a8a7a1",
+      "source_id": "src-0281",
+      "subject": "entity-06-03"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0288",
+      "key_id": "key-light-227",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "2ed31150969b29d7e3cdd7ebaaf91fd5164006b0beda51f3b111b0b910504f06",
+      "source_id": "src-0282",
+      "subject": "entity-06-03"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0289",
+      "key_id": "key-light-228",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "488d3a0724a51affc6556cfbfc8373e51d283157a1160fd2087517ce90480018",
+      "source_id": "src-0283",
+      "subject": "entity-06-04"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0290",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "e8a41c794bd2ecec81f9976a9bd1c1aec939799910e18dc93c94e06587bc5659",
+      "source_id": "src-0284",
+      "subject": "entity-06-04"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0291",
+      "key_id": "key-light-229",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "44ea70c7dbbcd809d99b0adedf23f2b1745dedfe1e43b6a22f9f2c6d8cd80444",
+      "source_id": "src-0285",
+      "subject": "entity-06-04"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0292",
+      "key_id": "key-light-230",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "7c659a0ec3496d0d27e0fc2e9e94d40140ff797b6ae66f51a8ee2a495e1b48f0",
+      "source_id": "src-0286",
+      "subject": "entity-06-04"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0293",
+      "key_id": "key-light-231",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "b36f0f4f7a86c0de886b2710cc6ca820ce0c69b1489314292f243132e2363537",
+      "source_id": "src-0287",
+      "subject": "entity-06-04"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0294",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "90da5da1ae154dfd2b1884ac6ee1ab8b82a51fc0a4864915941641e53be0c75f",
+      "source_id": "src-0288",
+      "subject": "entity-06-04"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0295",
+      "key_id": "key-light-232",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "881110945d056edda3cbe69865b45a6169858926f0fce5c189d28a4a4745fbbf",
+      "source_id": "src-0289",
+      "subject": "entity-06-05"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0296",
+      "key_id": "key-light-233",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "47843b36e00d6a7d4244969d1eb7db3379c3f141e277125a66684f7dd1399c56",
+      "source_id": "src-0290",
+      "subject": "entity-06-05"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0297",
+      "key_id": "key-light-234",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "b33ddf957bab88786c03fe7e1ed9a18a3f73f32855d9683920bd12f68c704d5f",
+      "source_id": "src-0291",
+      "subject": "entity-06-05"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0298",
+      "key_id": "key-heavy-02",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "d4642e83850ec474e852536650b03c40e98d0e411b024f2324f1aaa5b3ca5094",
+      "source_id": "src-0292",
+      "subject": "entity-06-05"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0299",
+      "key_id": "key-light-235",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "7dcc1ca8036ceaecd8480205d2dc4f56873dcdc6eb11d6075eb34b360fe0c9ac",
+      "source_id": "src-0293",
+      "subject": "entity-06-05"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0300",
+      "key_id": "key-light-236",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "fdf4fbbd25fda8f058978ec5555f4bb5d4b9432b197f356efffe210a2ad04369",
+      "source_id": "src-0294",
+      "subject": "entity-06-05"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0301",
+      "key_id": "key-light-237",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "5f297e1e81b2efaa6e789d3d0d447fab399d130dfc3daf5127993009e95abe1e",
+      "source_id": "src-0295",
+      "subject": "entity-06-f-expired"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 999700,
+      "id": "B0302",
+      "key_id": "key-light-238",
+      "nbf": 999100,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "420200d04e7838ce62895349840fbee6d5a480da3941aaec921a4f283d8db391",
+      "source_id": "src-0296",
+      "subject": "entity-06-f-expired"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0303",
+      "key_id": "key-light-239",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "ecd78e69b3d747963d34a54ec34da522c5ddfb7e2e043187ce4deff4e44188a0",
+      "source_id": "src-0297",
+      "subject": "entity-06-f-corrupt"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0304",
+      "key_id": "key-light-240",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "fe35fba197e12923a1d90c71fdf9235c1c8e410cc716cf2b948a5bc7087ff376",
+      "source_id": "src-0298",
+      "subject": "entity-06-f-corrupt"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0305",
+      "key_id": "key-light-241",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "a6c2769a07f1839d1ecdce68ca073e19664e96f3559ee2c0343cbb2f560a65e6",
+      "source_id": "src-0299",
+      "subject": "entity-06-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0306",
+      "key_id": "key-light-242",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "ff5343ec768d90bba5adf020358edc344f4cd42537eceb54849784c719c80024",
+      "source_id": "src-0300",
+      "subject": "entity-06-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0307",
+      "key_id": "key-light-243",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "bd45f62a8f374a12e4e142563032909c2765b854d4b9fe3e21d13040a1e2238b",
+      "source_id": "src-0301",
+      "subject": "entity-06-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g06",
+      "exp": 1000100,
+      "id": "B0308",
+      "key_id": "key-light-244",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "5888a6f786007712a53e46a58ccbe2a4de0db0eda1c8eea28a11e464a7027da6",
+      "source_id": "src-0301",
+      "subject": "entity-06-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0309",
+      "key_id": "key-light-245",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "22ee26a69250f4c8e1170e76b46c3f9d75891cd2be59ae1d096c9f7de3ae5748",
+      "source_id": "src-0302",
+      "subject": "entity-07-00"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0310",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "8c82f0db46dff74a0ecd2ce7cbe4b9b233883bcee1242013ec307bd7ca33f849",
+      "source_id": "src-0303",
+      "subject": "entity-07-00"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0311",
+      "key_id": "key-light-246",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "c45488f5d97ecfcfcba0ca1b9d59efbe0edc1856a7e69167c59a8dd186f33af6",
+      "source_id": "src-0304",
+      "subject": "entity-07-00"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0312",
+      "key_id": "key-light-247",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "f642fa7aa4b75d09892b621b7ce6ad22f3174e14b4d352613f362c1ab412686f",
+      "source_id": "src-0305",
+      "subject": "entity-07-00"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0313",
+      "key_id": "key-light-248",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "100c28175638be21d50890f5d0e4cd6d88b6ce184c29f93338c026baa0088ee8",
+      "source_id": "src-0306",
+      "subject": "entity-07-00"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0314",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "cf090d280808f65ca90ad3785cef7476178be2b8d1f7391f823409b3c92d19cf",
+      "source_id": "src-0307",
+      "subject": "entity-07-00"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0315",
+      "key_id": "key-light-249",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "12aedb11aa47b8824a8242208b2d1e6e22264c23bfe0fada704e130fff51f529",
+      "source_id": "src-0308",
+      "subject": "entity-07-01"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0316",
+      "key_id": "key-light-250",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "c6547e8d100c49df6833e9a5b021c9edfb4e248b75d298e2205728ccf5d691c3",
+      "source_id": "src-0309",
+      "subject": "entity-07-01"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0317",
+      "key_id": "key-light-251",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "92681514de59934577e31394258ae6c110b4b874ad11ccfd14671c5e89f008d5",
+      "source_id": "src-0310",
+      "subject": "entity-07-01"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0318",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "c94f50bb07e3ef103a0269eb4120b1f22bc9a17433c75dd7a1917dc407e296c2",
+      "source_id": "src-0311",
+      "subject": "entity-07-01"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0319",
+      "key_id": "key-light-252",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "acca9396c658f720bc6308849548c979d2417665aa52b2900ee958edca3e48f3",
+      "source_id": "src-0312",
+      "subject": "entity-07-01"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0320",
+      "key_id": "key-light-253",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "ba9a8c6580762d7620b3f37c306a731365a467a2f16da5bbff6a43d6e2c01bf4",
+      "source_id": "src-0313",
+      "subject": "entity-07-01"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0321",
+      "key_id": "key-light-254",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "c97c51260568776bf0d3de7caadb347e332926789d2bc95b71882acb01d2aa91",
+      "source_id": "src-0314",
+      "subject": "entity-07-02"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0322",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "7652cc9bace5eb66220e2563df6977fdb1b9aa760e1b95c9163308b8c914b205",
+      "source_id": "src-0315",
+      "subject": "entity-07-02"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0323",
+      "key_id": "key-light-255",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "b59a29a4bd7bedf04b22ea9b59d10d71dfaf2cf3b7c4136c98210fb834ac0252",
+      "source_id": "src-0316",
+      "subject": "entity-07-02"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0324",
+      "key_id": "key-light-256",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "eb657aa4ed5bd040af01a2e8d00f7e0ad3e5e2f4b9b5082cacbc1e3f6aa9faf2",
+      "source_id": "src-0317",
+      "subject": "entity-07-02"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0325",
+      "key_id": "key-light-257",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "06a2ac73f51771354d1c353850e59cbf92f90ac9e3b220d21597448b19eecfd2",
+      "source_id": "src-0318",
+      "subject": "entity-07-02"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0326",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "916785874682d1ea9ed1d7d25bc5d783f0d2828c59c15c10f77d14187ff4699f",
+      "source_id": "src-0319",
+      "subject": "entity-07-02"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0327",
+      "key_id": "key-light-258",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "3ec2a1bbb9e1e1a74ff6e8f027ea97951a6af46bcb660e696a92bf31510da1fe",
+      "source_id": "src-0320",
+      "subject": "entity-07-03"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0328",
+      "key_id": "key-light-259",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "93009c5d8b44e6ed5bb2e7ebf28e74a67d3ffb586800cf09e212eb953696bfeb",
+      "source_id": "src-0321",
+      "subject": "entity-07-03"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0329",
+      "key_id": "key-light-260",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "fb22f5cc5a8cb03431d358b19fe04f1cf6bfa8d1ba360fa55feea6cbbd7530bd",
+      "source_id": "src-0322",
+      "subject": "entity-07-03"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0330",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "a1deed8d998fb6391f24346523e4057616f2166fcb9476b79338da602b72d503",
+      "source_id": "src-0323",
+      "subject": "entity-07-03"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0331",
+      "key_id": "key-light-261",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "e32cdb1921a98aede318d4b6b4cb9a5d09a4f0a46e251f21a442815fed709751",
+      "source_id": "src-0324",
+      "subject": "entity-07-03"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0332",
+      "key_id": "key-light-262",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "122700aed01260d3567170b04813a034c68188f3ca105a9fbdff0338677ae5e3",
+      "source_id": "src-0325",
+      "subject": "entity-07-03"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0333",
+      "key_id": "key-light-263",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "b28e12c21d7ec2f7cb102972914abcb1f328e6b77592587c36a99e813ab7e19b",
+      "source_id": "src-0326",
+      "subject": "entity-07-04"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0334",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "6466535582dac1e32bd184fa3fffe8015c86a6bd94f2bb4cc1ceccbdff0ffe6f",
+      "source_id": "src-0327",
+      "subject": "entity-07-04"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0335",
+      "key_id": "key-light-264",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "b5944ddbfab20c6c7d1893b40734b58c940c8cf7c3ec247994bb9d89d2c43406",
+      "source_id": "src-0328",
+      "subject": "entity-07-04"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0336",
+      "key_id": "key-light-265",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "4057e12c58f7e0e9e17f9f0a3e2c0918bb3638fe570662510d22b6b1483e5496",
+      "source_id": "src-0329",
+      "subject": "entity-07-04"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0337",
+      "key_id": "key-light-266",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "1849a60f133c41c6b3dd82c5e669d0041263617a523d42b5da7c3a489b17fa9b",
+      "source_id": "src-0330",
+      "subject": "entity-07-04"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0338",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "09f71278faefd4315f9786c4c22a901b2bd590129f8b126b0142c791024e6d37",
+      "source_id": "src-0331",
+      "subject": "entity-07-04"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0339",
+      "key_id": "key-light-267",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "3ea7c2a6094f67e0534eb736e6774db330cfe99ca5c47783f6080b5c67c0b4a2",
+      "source_id": "src-0332",
+      "subject": "entity-07-05"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0340",
+      "key_id": "key-light-268",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "0162241d99bf705bee02c4e11a26e95e8461fee38a77c0ee269b1235df81155b",
+      "source_id": "src-0333",
+      "subject": "entity-07-05"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0341",
+      "key_id": "key-light-269",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "8d276e19bd8249610d30380ae72776bac567d08d64cca2e908006a18c50b3295",
+      "source_id": "src-0334",
+      "subject": "entity-07-05"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0342",
+      "key_id": "key-heavy-03",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "a4ff5d8194517faba76c3d37f6fa10abbc5849a655ff47a819d4e3eadb082b45",
+      "source_id": "src-0335",
+      "subject": "entity-07-05"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0343",
+      "key_id": "key-light-270",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "be40cf7a41bc6232d4c4f569b8e80f0eb7e3b64998bffa298d93907802f2ed65",
+      "source_id": "src-0336",
+      "subject": "entity-07-05"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0344",
+      "key_id": "key-light-271",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "39560c603f23dc8a055128c4d6af36f3ecd729e6db23217ff5c90a37dba3cb87",
+      "source_id": "src-0337",
+      "subject": "entity-07-05"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0345",
+      "key_id": "key-light-272",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "b4b190d2335ac9cab463472ad7bb4fccc90e1fb5eddc2d34a96d7e543839f5cb",
+      "source_id": "src-0338",
+      "subject": "entity-07-f-expired"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 999700,
+      "id": "B0346",
+      "key_id": "key-light-273",
+      "nbf": 999100,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "96d7228bbed2f2382ceea6de097a59308daf846a534e1ea4b619ead8628ff434",
+      "source_id": "src-0339",
+      "subject": "entity-07-f-expired"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0347",
+      "key_id": "key-light-274",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "8d3d3a2b93d7d8d79d2f8e21939d603853277ecf053fc19ab2eecb3e4cc57950",
+      "source_id": "src-0340",
+      "subject": "entity-07-f-corrupt"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0348",
+      "key_id": "key-light-275",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "c945fe98d216db514d62984e2bb61b99b371baea48e9ff5ee113fe9903b47304",
+      "source_id": "src-0341",
+      "subject": "entity-07-f-corrupt"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0349",
+      "key_id": "key-light-276",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "8556c33f634edb4ba2dd646ab718ded7cd5e6a626599d741e2f0258d15a08812",
+      "source_id": "src-0342",
+      "subject": "entity-07-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g00",
+      "exp": 1000100,
+      "id": "B0350",
+      "key_id": "key-light-277",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "989dd7b15d66ad29901a6680a99edeec8aa24b0eeaf950d70bc006e05ee77e36",
+      "source_id": "src-0343",
+      "subject": "entity-07-f-crossgrp"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0351",
+      "key_id": "key-light-278",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "fc6c7e46ba052f0071a8e5da58bbffdc9becce8c8d1653c061bc6e9abf7d2e1b",
+      "source_id": "src-0344",
+      "subject": "entity-07-f-singlesrc"
+    },
+    {
+      "custodian": "custody-g07",
+      "exp": 1000100,
+      "id": "B0352",
+      "key_id": "key-light-279",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "741c7a280082ed82396399d776fd6e5c5e0ac198ea3d1880a72514525296ef72",
+      "source_id": "src-0344",
+      "subject": "entity-07-f-singlesrc"
+    }
+  ],
+  "name": "large-structured",
+  "pseudo_salt": "large-salt",
+  "revocation_comparison": {
+    "heavy": "key-heavy-00",
+    "light": "key-light-000"
+  }
+}

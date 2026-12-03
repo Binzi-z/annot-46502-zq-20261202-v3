@@ -1,0 +1,276 @@
+{
+  "claims": [
+    {
+      "custodian": "custody-north",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "subject-alpha"
+    },
+    {
+      "custodian": "custody-north",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "subject-bravo"
+    },
+    {
+      "custodian": "custody-north",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "subject-charlie"
+    },
+    {
+      "custodian": "custody-north",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "subject-delta"
+    },
+    {
+      "custodian": "custody-north",
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "subject": "subject-echo"
+    },
+    {
+      "custodian": "custody-north",
+      "purposes": [
+        "research"
+      ],
+      "subject": "subject-alpha"
+    },
+    {
+      "custodian": "custody-north",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "subject-foxtrot"
+    },
+    {
+      "custodian": "custody-north",
+      "purposes": [
+        "marketing"
+      ],
+      "subject": "subject-golf"
+    }
+  ],
+  "epoch": 1000000,
+  "expected_approved_new": [
+    [
+      "subject-alpha",
+      "custody-north",
+      [
+        "analytics",
+        "marketing"
+      ]
+    ]
+  ],
+  "expected_unapproved_new": [
+    [
+      "subject-bravo",
+      "custody-north",
+      [
+        "analytics",
+        "marketing"
+      ]
+    ],
+    [
+      "subject-charlie",
+      "custody-north",
+      [
+        "analytics",
+        "marketing"
+      ]
+    ],
+    [
+      "subject-echo",
+      "custody-north",
+      [
+        "analytics",
+        "marketing"
+      ]
+    ],
+    [
+      "subject-foxtrot",
+      "custody-north",
+      [
+        "marketing"
+      ]
+    ],
+    [
+      "subject-golf",
+      "custody-north",
+      [
+        "marketing"
+      ]
+    ]
+  ],
+  "licenses": [
+    {
+      "custodian": "custody-north",
+      "exp": 1000100,
+      "id": "L01",
+      "key_id": "key-light-000",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "529010f00ac30a121d222710748778ebd0a489805b744f21257e8a35b696fbd4",
+      "source_id": "src-A1",
+      "subject": "subject-alpha"
+    },
+    {
+      "custodian": "custody-north",
+      "exp": 1000100,
+      "id": "L02",
+      "key_id": "key-light-001",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "cbb9792dd2d76e28284867e2d3a91079237a3ad9d195b8f986c7942f93011015",
+      "source_id": "src-A2",
+      "subject": "subject-alpha"
+    },
+    {
+      "custodian": "custody-north",
+      "exp": 1000100,
+      "id": "L03",
+      "key_id": "key-light-002",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "d1f87cb025af2999450d5b1b9753925d9a5e78d94f8e2cadd468a52ac9bb3a83",
+      "source_id": "src-B1",
+      "subject": "subject-bravo"
+    },
+    {
+      "custodian": "custody-north",
+      "exp": 1000100,
+      "id": "L04",
+      "key_id": "key-light-003",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "7840395c47292feb4cf3cff2d626153d28ee0453da2d21272248c0be0748878c",
+      "source_id": "src-B1",
+      "subject": "subject-bravo"
+    },
+    {
+      "custodian": "custody-north",
+      "exp": 1000100,
+      "id": "L05",
+      "key_id": "key-light-004",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "9d0d7ac00abb048655739a59d39125a5175eb755d9062df5671c456f3bec6c02",
+      "source_id": "src-C1",
+      "subject": "subject-charlie"
+    },
+    {
+      "custodian": "custody-south",
+      "exp": 1000100,
+      "id": "L06",
+      "key_id": "key-light-005",
+      "nbf": 999900,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "9fd9116e332a5d98f3c899c4ffd34dd9c8ea50c7be459a33fb5cfc1f5b3a42b1",
+      "source_id": "src-C2",
+      "subject": "subject-charlie"
+    },
+    {
+      "custodian": "custody-north",
+      "exp": 1000100,
+      "id": "L07",
+      "key_id": "key-light-006",
+      "nbf": 999900,
+      "purposes": [
+        "marketing",
+        "analytics"
+      ],
+      "sig": "751bd3234c4d77ae36a7d657718828b72871073b8eb838aff490f42d7e69e701",
+      "source_id": "src-D1",
+      "subject": "subject-delta"
+    },
+    {
+      "custodian": "custody-north",
+      "exp": 1000100,
+      "id": "L08",
+      "key_id": "key-light-007",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "eef9af0d5ca706deaf74f06fae0f4a84d2b65aee66524f189056828188ee6e1c",
+      "source_id": "src-E1",
+      "subject": "subject-echo"
+    },
+    {
+      "custodian": "custody-north",
+      "exp": 999800,
+      "id": "L09",
+      "key_id": "key-light-008",
+      "nbf": 999500,
+      "purposes": [
+        "analytics"
+      ],
+      "sig": "381da766edec4956ac06bba152a121c97623d420b86290c1c184ff022bb806ff",
+      "source_id": "src-E2",
+      "subject": "subject-echo"
+    },
+    {
+      "custodian": "custody-north",
+      "exp": 1000100,
+      "id": "L10",
+      "key_id": "key-light-009",
+      "nbf": 999900,
+      "purposes": [
+        "research"
+      ],
+      "sig": "796f14dcccd7d52f3afce6155651a5b1438ac4d89999669a2699eb84557f87c8",
+      "source_id": "src-A3",
+      "subject": "subject-alpha"
+    },
+    {
+      "custodian": "custody-north",
+      "exp": 1000100,
+      "id": "L11",
+      "key_id": "key-light-010",
+      "nbf": 999900,
+      "purposes": [
+        "marketing"
+      ],
+      "sig": "316e6b6f6957e093675b9fc2877f5463b3cade57bb8fafb27e59500509d952b0",
+      "source_id": "src-G1",
+      "subject": "subject-golf"
+    }
+  ],
+  "name": "small-handcheckable",
+  "pseudo_salt": "small-salt",
+  "revocation_cases": [
+    {
+      "expect_invalidates": [
+        "subject-alpha"
+      ],
+      "key_id": "key-light-000"
+    },
+    {
+      "expect_invalidates": [],
+      "key_id": "key-light-006"
+    }
+  ]
+}
